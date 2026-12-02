@@ -18,6 +18,6 @@ public class Kafe22 {
     }
 
     public static void main(String[] args) {
-        Menu("Andi", true);
+        Menu("Budi", false);
     }
 }
